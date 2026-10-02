@@ -15,7 +15,7 @@ while True:
     # red_upper = numpy.array([10, 255, 255])
     # red_mask = cv2.inRange(hsv, red_lower, red_upper)
 
-    green_lower = numpy.array([35, 30, 20])
+    green_lower = numpy.array([35, 70, 20])
     green_upper = numpy.array([85, 255, 255])
     green_mask = cv2.inRange(hsv, green_lower, green_upper)
 
